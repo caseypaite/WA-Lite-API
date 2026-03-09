@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+app.pid
+.wwebjs_auth/
+.wwebjs_cache/
+google-chrome-stable_current_amd64.deb
+envt
+"\001\220"
