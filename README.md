@@ -2,6 +2,10 @@
 
 This project provides a REST API for interacting with WhatsApp using the `whatsapp-web.js` library.
 
+## DEMO
+
+The API is used to share links to cyber security related news and incidents through WhatsApp channel at [https://whatsapp.com/channel/0029VbBxBJfBA1f0xn4Rwd1g](https://whatsapp.com/channel/0029VbBxBJfBA1f0xn4Rwd1g)
+
 ## Features
 - **Authentication**: QR Code generated in terminal and available via webhook.
 - **Messaging**: Send text (with automatic link previews), media, and react to messages.
